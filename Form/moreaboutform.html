@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+   
+    <title>more form </title>
+
+</head>
+<body>
+    <!-- this section will be more advance form because it will teach us how to use form in a paragraph andb how to controll dem in HTML-->
+    <h1>Text area</h1>
+    <form action="">
+        <label for="notes">addiational notes:</label>
+        <textarea rows="5" cols="50" id="notes">
+            my name is naim
+        </textarea>
+    </form>
+    <h2> checkboxes</h2> <!-- this is for check boxes like ( remember this divce etc)-->
+    <form action="">
+        <label for="username">username</label>
+        <input type="text" placeholder="username" id="username">
+         <div>
+        <label for="subscribe">subscribe to linkdn</label>
+        <input type="checkbox" id="subscribe" name="subscribe">
+        </div>
+        <button>submit</button>
+
+    </form>
+    <h2>range input</h2><!--this is basically a slider we can use those to fix a range -->
+    <form action="">
+        <label for="volume">volume</label>
+        <input type="range" min="0" max="10" name="volume" id="volume" value="2">
+        <button>submit</button>
+    </form>
+    <h2>Select</h2><!--this is for dropdown select thing . for this we use 2 different elements 1. select and 2. options-->
+    <form action="">
+        <label for="animals name">animals:</label>
+        <select name="animals" id="animals name">
+            <option value="dog">dog</option>
+            <option value="cat">cat</option>
+            <option value="mice">mice</option>
+        </select>
+        <button>submit</button>
+    </form>
+    <h2>Radio button</h2> <!--this is bassically for the check any one button from diffetent option-->
+    <form action="">
+        <fieldset>
+            <legend> pick your shirt size</legend>
+        <div>
+        <input type="radio" name="size" id="small" value="small">
+        <label for="small">small</label>
+        </div>
+         <div>
+        <input type="radio" name="size" id="medium" value="medium" >
+        <label for="medium">medium</label>
+        </div>
+         <div>
+        <input type="radio" name="size" id="large" name="size" value="large">
+        <label for="large">large</label>
+        </div>
+        </fieldset>
+        <button>submit</button>
+    </form>
+
+</body>
+</html>

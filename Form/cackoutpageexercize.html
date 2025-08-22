@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    
+    <title>Checkout</title>
+</head>
+<body>
+    <h1>Checkout</h1>
+    <form action="">
+        <label for="Payment">Payment method</label>
+        <select name="payment options" id="Payment">
+            <option value="discovery">Discovery ending in 2022</option>
+            <option value="american express">American Express ending in 2023</option>
+            <option value="Credit Union">Credit Union ending in 2024</option>
+
+        </select>
+           <fieldset>
+            <legend>Shipping Method</legend>
+            <div>
+                <input type="radio" name="Shipping" id="fast" value="2 days">
+                <label for="fast">FREE-Two Day Shipping</label>
+            </div>
+            <div>
+                <input type="radio" name="Shipping" id="standard" value="standard">
+                <label for="standard">FREE- standard Shipping ( 4-5 Business days)</label>
+            </div>
+            <div>
+                <input type="radio" name="Shipping" id="no rush" value="no rush">
+                <label for="no rush">FREE-No Rush Shipping (5 Business days)</label>
+            </div>
+        </fieldset>
+        <label for="gift">This is a gift</label>
+        <input type="checkbox" name="gift" id="gift">
+        <button>Place your order</button>
+    </form>
+    
+</body>
+</html>

@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+   
+    <title>text inputs</title>
+</head>
+<body>
+    <h1>Forms Basics </h1>
+    <!--so, in this particuler think we will learn about text inputs which basically we saw in the different pages where we saw diffrent boxes etc ( like username and password ) for this must use input attribute also if you want to give any name we can use placeholder attribute -->
+    <form action="/login">
+        <div>
+       <input type="text" placeholder="username" required>
+       <input type="password" placeholder="password" required>
+       <button>log in</button>
+       </div>
+    </form>
+    <!--if we want to put a buttion its have to be inside of the form because outside of the from its just a buttion nothing else and one more think about it is if we use button attribute its automatic type is "submit"-->
+<h2> Input elemets </h2>
+<form action="">
+    <div>
+    <label for="email">Email:</label>
+    <input type="email" placeholder="email" id="email">
+    </div>
+    <div>
+    <label for="linkdn">linkdn:</label>
+    <input type="url" placeholder="url" id="linkdn">
+    </div>
+    <div>
+    <label for="number">number:</label>
+    <input type="number" id="number">
+    </div>
+    <button>submit</button>
+</form>
+<h2>Name attribute</h2>
+<form action="">
+    <label for="state">state:</label>
+    <input type="text" name="state" id="state">
+    <button>submit</button>
+</form>
+
+
+</body>
+</html>

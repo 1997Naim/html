@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+   
+    <title>tables</title>
+    <style>
+        thead {
+            background-color: blue;
+            color: brown;
+        }
+        td{
+            border: 1px solid black;
+        }
+    </style>
+</head>
+<body>
+   <!--for the table the we have to always remmber that the parent table is <table> without this we can't craete ant kind of table --> 
+    <!-- for every row we use <tr> elements and if there are any content inside the row we have to pu in <td> elements its also represent data cell-->
+        <!-- the next thing is table header <th> elements -->
+        <!-- the next thing is <caption> elementrs -->
+        <!-- the next things are colspan and rowspan those are the attributes creates layouts  we use this for one item take multiple rown or collums -->
+
+        <h1>Movie table</h1>
+        <table>
+            <caption> <b>Top Imdb movies</b></caption>
+            <thead>
+            <tr>
+                <th>Movie title</th>
+                <th>Realese Year</th>
+                <th>Imdb ratting</th>
+            </tr>
+            </thead>
+            <tbody>
+            <tr>
+                <td> shawshank redeption</td>
+                <td>1994</td>
+                <td>9.2</td>
+            </tr>
+            <tr>
+                <td> the godfather</td>
+                <td> 1992</td>
+                <td>9.2</td>
+            </tr>
+            <tr>
+                <td>the dark knight</td>
+                <td>2008</td>
+                <td>9.0</td>
+            </tr>
+            </tbody>
+        </table>
+
+    <table>
+        <thead>
+            <tr>
+                <th>Item</th>
+                <th>Quantity</th>
+                <th>Unit price</th>
+                <th>Price</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td>penglis</td>
+                <td>   2</td>
+                <td> $1</td>
+                <td> $2</td>
+            </tr>
+            <tr>
+                <td>Erasers</td>
+                <td>   4</td>
+                <td> $0.50</td>
+                <td> $2</td>
+            </tr>
+            <tr>
+                <td colspan="3">subtotal</td>
+                <td>$4</td>
+            </tr>
+            <tr>
+                <td colspan="2"> tax</td>
+                <td>10%</td>
+                <td>$0.4</td>
+            </tr>
+        </tbody>
+    </table>
+
+
+        
+</body>
+</html>
